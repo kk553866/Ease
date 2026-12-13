@@ -1,1 +1,5 @@
+# Apne EaseMate emails yahan ek-ek line me paste karo
+user1@example.com
+user2@example.com
+user3@example.com
 
